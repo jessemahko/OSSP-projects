@@ -1,7 +1,6 @@
 # Unix Utilities
 
-Simple C versions of `cat`, `grep`, `zip` and `unzip`, made for the OSTEP
-"initial-utilities" project.
+Simple C versions of `cat`, `grep`, `zip` and `unzip`
 
 ## Building
 
